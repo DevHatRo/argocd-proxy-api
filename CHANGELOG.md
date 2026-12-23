@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.4](https://github.com/DevHatRo/argocd-proxy-api/compare/v1.2.3...v1.2.4) (2026-12-23)
+
+
+### CI/CD
+
+* **deps:** bump googleapis/release-please-action ([#53](https://github.com/DevHatRo/argocd-proxy-api/issues/53)) ([7b90e28](https://github.com/DevHatRo/argocd-proxy-api/commit/7b90e28a2785525d00dcd5cc6584dc2d1b441d2b))
+
 ## [1.2.3](https://github.com/DevHatRo/argocd-proxy-api/compare/v1.2.2...v1.2.3) (2026-11-25)
 
 
