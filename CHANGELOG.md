@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.6](https://github.com/DevHatRo/argocd-proxy-api/compare/v1.2.5...v1.2.6) (2026-12-31)
+
+
+### Miscellaneous
+
+* remove dependabot ([2b198ee](https://github.com/DevHatRo/argocd-proxy-api/commit/2b198ee989059386b2972be0c279d70824ab5a83))
+
 ## [1.2.5](https://github.com/DevHatRo/argocd-proxy-api/compare/v1.2.4...v1.2.5) (2026-12-31)
 
 
