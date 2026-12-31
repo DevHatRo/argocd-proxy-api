@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.5](https://github.com/DevHatRo/argocd-proxy-api/compare/v1.2.4...v1.2.5) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** upgrade golang.org/x/net to v0.64.0 ([3f249e2](https://github.com/DevHatRo/argocd-proxy-api/commit/3f249e265b861431e11cfe3b6e8b1490012eb01b))
+
 ## [1.2.4](https://github.com/DevHatRo/argocd-proxy-api/compare/v1.2.3...v1.2.4) (2026-12-23)
 
 
