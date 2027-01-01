@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.7](https://github.com/DevHatRo/argocd-proxy-api/compare/v1.2.6...v1.2.7) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** upgrade Go stdlib to 1.27.5 ([3646ee0](https://github.com/DevHatRo/argocd-proxy-api/commit/3646ee01f1c1a0c871b8ffc2075a7cf4101bf5d7))
+
 ## [1.2.6](https://github.com/DevHatRo/argocd-proxy-api/compare/v1.2.5...v1.2.6) (2026-12-31)
 
 
